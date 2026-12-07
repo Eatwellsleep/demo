@@ -72,6 +72,45 @@ button:hover {
   font-weight: 600;
 }
 
+.todo-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.todo-form input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.todo-list {
+  list-style: none;
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.todo-item {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.todo-item.done {
+  text-decoration: line-through;
+  color: #57606a;
+  background: var(--bg);
+}
+
+.card + .card {
+  margin-top: 24px;
+}
+
 .site-footer {
   text-align: center;
   padding: 24px;

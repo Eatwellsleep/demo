@@ -1,6 +1,6 @@
 # 静态前端示例 / Static Frontend Demo
 
-无需构建工具与依赖，原生 HTML + CSS + JavaScript 实现。
+无需构建工具与依赖，原生 HTML + CSS + JavaScript 实现，包含点击计数与待办清单两个小示例。
 
 ## 目录结构 / Structure
 
@@ -10,7 +10,7 @@ web/
 ├── css/
 │   └── style.css        # 样式 / Styles
 └── js/
-    └── main.js          # 交互逻辑 / Interaction logic
+    └── main.js          # 交互逻辑（计数 + 待办）/ Interaction logic
 ```
 
 ## 运行 / Run

@@ -14,6 +14,7 @@
 ```text
 demo/
 ├── README.md              # 项目说明文档 / Project documentation
+├── LICENSE                # MIT 开源许可证 / MIT license
 ├── .gitignore             # 忽略规则 / Ignore rules
 ├── web/                   # 静态前端（HTML + CSS + JS）/ Static frontend
 │   ├── index.html
@@ -24,7 +25,9 @@ demo/
     ├── main.py
     ├── requirements.txt
     ├── src/core.py
+    ├── src/utils.py
     ├── tests/test_core.py
+    ├── tests/test_utils.py
     └── README.md
 ```
 
@@ -50,8 +53,8 @@ python -m unittest discover -s tests -v
 
 ## 使用说明 / Usage
 
-- `web/`：原生 HTML/CSS/JS 的点击计数示例，无需构建工具。
-- `python/`：含主入口、核心函数与标准库 `unittest` 测试，暂不依赖第三方库。
+- `web/`：原生 HTML/CSS/JS，含点击计数与待办清单两个示例，无需构建工具。
+- `python/`：含主入口、核心函数、工具函数与标准库 `unittest` 测试，暂不依赖第三方库。
 
 ## 开发规范 / Development
 
@@ -60,7 +63,7 @@ python -m unittest discover -s tests -v
 
 ## 许可证 / License
 
-暂无许可证 / No license provided yet.
+本项目基于 [MIT License](LICENSE) 开源 / Released under the MIT License.
 
 ## 作者 / Author
 
