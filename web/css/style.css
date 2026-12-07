@@ -4,6 +4,16 @@
   --bg: #f6f8fa;
   --card: #ffffff;
   --border: #d0d7de;
+  --muted: #57606a;
+}
+
+[data-theme="dark"] {
+  --primary: #e6edf3;
+  --accent: #4493f8;
+  --bg: #0d1117;
+  --card: #161b22;
+  --border: #30363d;
+  --muted: #8b949e;
 }
 
 * {
@@ -32,7 +42,7 @@ body {
 }
 
 .subtitle {
-  color: #57606a;
+  color: var(--muted);
   margin-top: 8px;
 }
 
@@ -103,7 +113,7 @@ button:hover {
 
 .todo-item.done {
   text-decoration: line-through;
-  color: #57606a;
+  color: var(--muted);
   background: var(--bg);
 }
 
@@ -111,9 +121,19 @@ button:hover {
   margin-top: 24px;
 }
 
+.theme-toggle {
+  background: var(--card);
+  color: var(--primary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 0.875rem;
+  margin-bottom: 16px;
+}
+
 .site-footer {
   text-align: center;
   padding: 24px;
-  color: #57606a;
+  color: var(--muted);
   font-size: 0.875rem;
 }

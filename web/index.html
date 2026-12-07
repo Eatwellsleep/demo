@@ -5,9 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>demo - Web Frontend</title>
   <link rel="stylesheet" href="css/style.css" />
+  <script>
+    // 提前应用已保存主题，避免刷新闪烁 / Apply saved theme before render
+    (function () {
+      var saved = localStorage.getItem("theme");
+      if (saved === "dark" || saved === "light") {
+        document.documentElement.setAttribute("data-theme", saved);
+      }
+    })();
+  </script>
 </head>
 <body>
   <header class="site-header">
+    <button id="theme-toggle" type="button" class="theme-toggle">🌙 深色 / Dark</button>
     <h1 id="app-title">demo</h1>
     <p class="subtitle">静态前端演示页面 / Static frontend demo</p>
   </header>

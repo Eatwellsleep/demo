@@ -34,3 +34,28 @@ todoForm.addEventListener("submit", (event) => {
   todoList.appendChild(item);
   todoInput.value = "";
 });
+
+// 静态前端示例：明暗主题切换（本地记忆）
+// Static frontend example: light/dark theme toggle (persisted locally)
+
+const themeToggle = document.getElementById("theme-toggle");
+
+function currentTheme() {
+  return document.documentElement.getAttribute("data-theme") === "dark"
+    ? "dark"
+    : "light";
+}
+
+function renderThemeButton() {
+  const dark = currentTheme() === "dark";
+  themeToggle.textContent = dark ? "☀️ 浅色 / Light" : "🌙 深色 / Dark";
+}
+
+themeToggle.addEventListener("click", () => {
+  const next = currentTheme() === "dark" ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", next);
+  localStorage.setItem("theme", next);
+  renderThemeButton();
+});
+
+renderThemeButton();

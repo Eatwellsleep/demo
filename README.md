@@ -1,8 +1,10 @@
 # demo
 
-**English:** A demonstration repository containing two starter skeletons: a static frontend page and a minimal Python package.
+![Python tests](https://github.com/Eatwellsleep/demo/actions/workflows/python-tests.yml/badge.svg)
 
-**中文：** 一个演示仓库，包含两套起步骨架：静态前端页面与最小 Python 包。
+**English:** A demonstration repository containing two starter skeletons: a static frontend page and a Python command-line tool.
+
+**中文：** 一个演示仓库，包含两套起步骨架：静态前端页面与 Python 命令行小工具。
 
 ## 项目简介 / Overview
 
@@ -16,18 +18,22 @@ demo/
 ├── README.md              # 项目说明文档 / Project documentation
 ├── LICENSE                # MIT 开源许可证 / MIT license
 ├── .gitignore             # 忽略规则 / Ignore rules
+├── .github/
+│   └── workflows/
+│       └── python-tests.yml  # CI：自动运行单元测试 / CI: run tests
 ├── web/                   # 静态前端（HTML + CSS + JS）/ Static frontend
 │   ├── index.html
 │   ├── css/style.css
 │   ├── js/main.js
 │   └── README.md
-└── python/                # Python 脚本骨架 / Python script skeleton
+└── python/                # Python 命令行工具 / Python CLI tool
     ├── main.py
     ├── requirements.txt
     ├── src/core.py
     ├── src/utils.py
     ├── tests/test_core.py
     ├── tests/test_utils.py
+    ├── tests/test_cli.py
     └── README.md
 ```
 
@@ -42,19 +48,20 @@ python -m http.server 8000 --directory web
 # 访问 http://localhost:8000
 ```
 
-### Python 示例 / Python demo
+### Python 命令行工具 / Python CLI
 
 ```bash
 cd python
-python main.py
+python main.py greet Eatwellsleep   # 查看更多子命令: python main.py --help
 # 运行测试 / Run tests
 python -m unittest discover -s tests -v
 ```
 
 ## 使用说明 / Usage
 
-- `web/`：原生 HTML/CSS/JS，含点击计数与待办清单两个示例，无需构建工具。
-- `python/`：含主入口、核心函数、工具函数与标准库 `unittest` 测试，暂不依赖第三方库。
+- `web/`：原生 HTML/CSS/JS，含点击计数、待办清单与明暗主题切换，无需构建工具。
+- `python/`：基于标准库 argparse 的命令行工具，含核心函数、工具函数与 `unittest` 测试，暂不依赖第三方库。
+- CI：推送或发起 PR 到 `main` 时，GitHub Actions 会在 Python 3.11 / 3.12 / 3.13 下自动运行测试。
 
 ## 开发规范 / Development
 
