@@ -1,36 +1,57 @@
 # demo
 
-**English:** A general-purpose demonstration repository used to practice GitHub workflows, repository structure, and project documentation.
-**中文：** 一个通用演示仓库，用于练习 GitHub 协作流程、仓库结构与项目文档编写。
+**English:** A demonstration repository containing two starter skeletons: a static frontend page and a minimal Python package.
+
+**中文：** 一个演示仓库，包含两套起步骨架：静态前端页面与最小 Python 包。
 
 ## 项目简介 / Overview
 
-- English: This repository serves as a starter demo. It currently contains only this README and is intended to be filled in with real code, examples, or notes over time.
-- 中文：本仓库作为起步演示，目前仅包含本说明文件，后续可逐步补充实际代码、示例或笔记。
+- English: This repo holds two independent examples under `web/` and `python/`, used to practice repository structure, documentation, and basic workflows.
+- 中文：本仓库在 `web/` 与 `python/` 下各放一个独立示例，用于练习仓库结构、文档编写与基本开发流程。
 
 ## 目录结构 / Directory Structure
 
 ```text
 demo/
-└── README.md        # 项目说明文档 / Project documentation
+├── README.md              # 项目说明文档 / Project documentation
+├── .gitignore             # 忽略规则 / Ignore rules
+├── web/                   # 静态前端（HTML + CSS + JS）/ Static frontend
+│   ├── index.html
+│   ├── css/style.css
+│   ├── js/main.js
+│   └── README.md
+└── python/                # Python 脚本骨架 / Python script skeleton
+    ├── main.py
+    ├── requirements.txt
+    ├── src/core.py
+    ├── tests/test_core.py
+    └── README.md
 ```
 
 ## 快速开始 / Getting Started
 
-1. 克隆仓库 / Clone the repository:
+### 静态前端 / Static frontend
 
-   ```bash
-   git clone https://github.com/Eatwellsleep/demo.git
-   cd demo
-   ```
+直接用浏览器打开 `web/index.html`，或启动本地静态服务：
 
-2. 按照项目实际需要安装依赖并运行（待补充）。
-   Install dependencies and run the project as needed (to be filled in).
+```bash
+python -m http.server 8000 --directory web
+# 访问 http://localhost:8000
+```
+
+### Python 示例 / Python demo
+
+```bash
+cd python
+python main.py
+# 运行测试 / Run tests
+python -m unittest discover -s tests -v
+```
 
 ## 使用说明 / Usage
 
-> 待补充：项目的主要功能、运行方式与示例。
-> To be filled in: main features, how to run, and examples.
+- `web/`：原生 HTML/CSS/JS 的点击计数示例，无需构建工具。
+- `python/`：含主入口、核心函数与标准库 `unittest` 测试，暂不依赖第三方库。
 
 ## 开发规范 / Development
 

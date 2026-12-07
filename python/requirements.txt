@@ -1,0 +1,2 @@
+# 本示例暂未依赖第三方库；如需安装依赖，在此列出 / No third-party deps yet.
+# pytest>=8.0
